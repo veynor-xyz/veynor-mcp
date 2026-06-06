@@ -1,0 +1,32 @@
+{
+  "name": "veynor-mcp-server",
+  "version": "0.1.0",
+  "description": "Veynor MCP server — prediction market intelligence for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "node dist/src/index.js",
+    "dev": "tsx watch src/index.ts",
+    "keygen": "node --env-file=.env dist/scripts/keygen.js"
+  },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^0.39.0",
+    "@modelcontextprotocol/sdk": "^1.10.2",
+    "better-sqlite3": "^9.4.3",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.2.0",
+    "stripe": "^14.25.0",
+    "nodemailer": "^6.9.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "@types/better-sqlite3": "^7.6.8",
+    "@types/express": "^4.17.21",
+    "@types/node": "^20.0.0",
+    "@types/nodemailer": "^6.4.0",
+    "@types/uuid": "^9.0.0",
+    "tsx": "^4.7.0",
+    "typescript": "^5.3.0"
+  }
+}
