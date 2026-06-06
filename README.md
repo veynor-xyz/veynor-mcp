@@ -419,14 +419,14 @@ Uses `get_topic_markets` with `tag=geopolitics`.
 - [x] Stripe integration for plan upgrades
 - [ ] Streaming whale alerts (webhook / websocket)
 - [ ] Portfolio monitoring tool
-- [ ] MCP registry listing
+- [x] MCP registry listing
 
 ---
 
 ## Self-hosting
 
 ```bash
-git clone https://github.com/veynor-xyz/mcp
+git clone https://github.com/veynor-xyz/veynor-mcp
 cd mcp-server
 npm install
 cp .env.example .env
